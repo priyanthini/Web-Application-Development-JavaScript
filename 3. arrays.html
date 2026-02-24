@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arrays Page</title>
+        
+    </head>
+    <body>
+        <script>
+            // Array declaration
+            const fruits1 = ["Apple", "Grapes" , "Orange"];
+            const fruits2 = new Array("Apple", "Grapes" , "Orange");
+            
+            document.write(typeof(fruits1) + "<br>")
+            document.write(typeof(fruits2) + "<br>")
+
+            // Accessing array values
+            document.write(fruits1[1] + "<br>")
+            // Length
+            document.write(fruits1.length + "<br>")
+
+            // toString()
+            document.write(fruits1 + "<br>")
+            document.write(fruits1.toString() + "<br>")
+
+            // join
+            document.write(fruits1.join('$') + "<br>")
+
+            // sort
+            const arr = ["python", "javascript", "jsp", "c++"]
+            document.write(arr.sort() + "<br>")
+
+            // reverse
+            document.write(arr.reverse() + "<br>")
+        </script>

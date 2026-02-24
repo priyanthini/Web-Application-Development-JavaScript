@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Dates in JavaScript </h1>
+    <script>
+        // By default, JavaScript will use the browser's time zone and display a date as a full text string:
+        const current_date = new Date();
+        document.write("Today is " + current_date + "<br>");
+        const current_date_2 = new Date("2015-08-15");
+        document.write("Today is " + current_date_2 + "<br>");
+
+        const new_date = new Date(2018 ); // if you give only one argument it will be treated as milliseconds
+        document.write("Today is " + new_date + "<br>");
+
+        document.write(current_date.toDateString());
+        document.write(current_date.toGMTString());
+        document.write(current_date.toISOString());
+        document.write(current_date.toString());
+        document.write(now() + "<br>");
+        // Date.now() returns the number of milliseconds since January 1, 1970.
+        let milliseconds = Date.now();
+        document.write(milliseconds  + "<br>");
+
+        // If you have a valid date string, you can use the Date.parse() method to convert it to milliseconds.
+        // it returns the number of milliseconds between the date and January 1, 1970.
+        // let msec = Date.parse(current_date);
+        let msec = Date.parse("1970-01-02");
+        document.write(msec  + "<br>");
+
+        document.write(current_date.getFullYear() + "<br>");
+        document.write(current_date.getMonth() + "<br>"); // 0 - 11
+        document.write(current_date.getDate() + "<br>");
+        document.write(current_date.getDay() + "<br>");
+        document.write(current_date.getHours() + "<br>");
+        document.write(current_date.getMinutes() + "<br>");
+        document.write(current_date.getSeconds() + "<br>");
+        document.write(current_date.getMilliseconds() + "<br>");
+        document.write(current_date.getTime() + "<br>"); // It returns the number of milliseconds since January 1, 1970
+    </script>
+</body>
+</html>

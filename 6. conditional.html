@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Conditional Statements </title>
+    </head>
+    <body>
+        <p id="demo"></p>
+        <script>
+        age = 3;
+
+        // Simple if
+        if (age >= 18) {
+            alert("You can vote")
+        }
+
+        // If-else
+        if (age >= 18) {
+            alert("You can vote");
+        }
+        else{
+            alert("You cannot vote");
+        }
+
+        // Nested if
+        let time = 17;
+
+        if (time < 12) {
+            alert("Good Morning");
+        }
+        else if(time < 15){
+            alert("Good Afternoon");
+        }
+        else{
+            alert("Good Evening");
+        }
+
+        // Switch-case
+        let option = 1;
+
+        switch(option) {
+        case 1:
+        document.write("You have selected 1");
+        break;
+        case 2:
+        document.write("You have selected 2");
+        break;
+        default:
+        document.write("Please select an option");
+        }
+        </script>
+    </body>
+</html>

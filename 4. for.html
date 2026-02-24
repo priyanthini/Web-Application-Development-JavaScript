@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> For Loops </title>
+    </head>
+    <body>
+        <p id="demo"></p>
+        <script>
+            let text="hello";
+
+            for (let i = 0; i < 5; i++) {
+                text += "The number is " + i + "<br>";
+            }
+            document.write(text + "<br>")
+
+            // for-in loop
+            var numbers = [10,20,30,40];
+            let sum = 0;
+
+            for (let x in numbers) {
+                sum += numbers[x];
+                document.write(x + "<br>")
+            }
+            document.write(sum + "<br>")
+
+            // for-of loop
+            let greeting = "Good Morning";
+
+            for (let x of greeting) {
+                document.write(x+"<br>");
+            }
+
+        </script>
+    </body>
+</html>
+
